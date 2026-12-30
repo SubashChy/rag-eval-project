@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": "g001",
+    "query": "What is the highest law of Nepal?",
+    "ideal_answer": "The Constitution of Nepal is the fundamental law of the country. Any law that goes against the Constitution is void to the extent of the inconsistency.",
+    "source": "The Constitution of Nepal, Article 1"
+  },
+  {
+    "id": "g002",
+    "query": "Who has the power to make decisions for the country?",
+    "ideal_answer": "The sovereignty and state power of Nepal are vested in the Nepali people. This power is exercised according to the Constitution.",
+    "source": "The Constitution of Nepal, Article 2"
+  },
+  {
+    "id": "g003",
+    "query": "Is Nepal a secular or religious country?",
+    "ideal_answer": "Nepal is a secular state. The Constitution explains that secularism includes religious and cultural freedom, including the protection of religions and cultures.",
+    "source": "The Constitution of Nepal, Article 4"
+  },
+  {
+    "id": "g004",
+    "query": "Which language is the official language of Nepal?",
+    "ideal_answer": "Nepali written in the Devanagari script is the official language of Nepal. Provinces can also choose additional official languages through provincial law.",
+    "source": "The Constitution of Nepal, Article 7"
+  },
+  {
+    "id": "g005",
+    "query": "Can someone get Nepali citizenship through their mother?",
+    "ideal_answer": "Yes. The Constitution includes provisions for citizenship by descent through a Nepali mother in certain circumstances, including when the father cannot be traced and the mother has resided in Nepal.",
+    "source": "The Constitution of Nepal, Article 11(5)"
+  },
+  {
+    "id": "g006",
+    "query": "Can I freely share my opinions in Nepal?",
+    "ideal_answer": "Yes. Every citizen has the freedom of opinion and expression. However, the law can place reasonable restrictions on certain acts, such as those that threaten national security or encourage discrimination and violence.",
+    "source": "The Constitution of Nepal, Article 17(2)(a)"
+  },
+  {
+    "id": "g007",
+    "query": "Does the Constitution say that everyone should be treated equally?",
+    "ideal_answer": "Yes. All citizens are equal before the law and have equal protection of the law. Discrimination based on factors such as caste, religion, sex, language, region and economic condition is prohibited.",
+    "source": "The Constitution of Nepal, Article 18"
+  },
+  {
+    "id": "g008",
+    "query": "Can the government check my personal documents and private information whenever it wants?",
+    "ideal_answer": "No. The Constitution protects the privacy of every person, including their residence, property, documents, personal data and correspondence, except as permitted by law.",
+    "source": "The Constitution of Nepal, Article 28"
+  },
+  {
+    "id": "g009",
+    "query": "What happens if someone is arrested by the police?",
+    "ideal_answer": "An arrested person must be informed about the reason for arrest and has the right to consult a lawyer. The person must generally be presented before an adjudicating authority within 24 hours, excluding the necessary travel time.",
+    "source": "The Constitution of Nepal, Article 20"
+  },
+  {
+    "id": "g010",
+    "query": "Is education free for children in Nepal?",
+    "ideal_answer": "Every citizen has the right to compulsory and free basic education and free secondary education from the State.",
+    "source": "The Constitution of Nepal, Article 31(2)"
+  },
+  {
+    "id": "g011",
+    "query": "What rights do women have under the Constitution?",
+    "ideal_answer": "Women have equal lineage rights, rights to safe motherhood and reproductive health, protection against violence and exploitation, and equal rights to property and family affairs with their husbands.",
+    "source": "The Constitution of Nepal, Article 38"
+  },
+  {
+    "id": "g012",
+    "query": "Can children be forced to work in factories or mines?",
+    "ideal_answer": "No. The Constitution states that children must not be engaged in factories, mines or similar hazardous work. Such acts are punishable by law.",
+    "source": "The Constitution of Nepal, Article 39(4) and 39(10)"
+  },
+  {
+    "id": "g013",
+    "query": "What are the main duties of Nepali citizens?",
+    "ideal_answer": "Citizens must protect Nepal's nationality, sovereignty and territorial integrity, follow the Constitution and laws, provide compulsory service when required by the State, and protect public property.",
+    "source": "The Constitution of Nepal, Article 48"
+  },
+  {
+    "id": "g014",
+    "query": "How many levels of government are there in Nepal?",
+    "ideal_answer": "Nepal has three levels of government: the Federation, the Province and the Local Level. All three exercise state power according to the Constitution and the law.",
+    "source": "The Constitution of Nepal, Article 56"
+  },
+  {
+    "id": "g015",
+    "query": "What does the Constitution say about protecting the environment?",
+    "ideal_answer": "Every citizen has the right to live in a clean and healthy environment. A person who suffers damage from environmental pollution or degradation has the right to compensation according to law.",
+    "source": "The Constitution of Nepal, Article 30"
+  }
+]

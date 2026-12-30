@@ -1,0 +1,27 @@
+[project]
+name = "rag-eval-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Subash06", email = "subashchaudhary0000@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=1.5.9",
+    "deepeval>=4.3.7",
+    "langchain-chroma>=1.2.0",
+    "langchain-core>=1.9.6",
+    "langchain-openai>=1.8.11",
+    "langchain-text-splitters>=1.2.0",
+    "openai>=3.76.1",
+    "pypdf>=7.4.2",
+    "pytest>=9.2.0",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+]
+
+[project.scripts]
+rag-eval-project = "rag_eval_project:main"
+
+
