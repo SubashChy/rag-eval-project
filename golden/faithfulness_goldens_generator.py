@@ -64,17 +64,30 @@ response = client.responses.create(
     instructions="""
     You are an expert dataset generator.
 
-    Generate 15 questions for evaluating the faithfulness
-    of an LLM generator using the provided document chunks.
+    Generate exactly 15 questions for evaluating LLM faithfulness
+    using the provided document chunks.
 
-    Rules:
-    - Generate meaningful questions based on the chunks.
-    - Each question must be answerable from its ideal_context.
-    - ideal_context must contain relevant original passages.
-    - Do not invent information.
-    - Use only the provided document chunks.
-    - Generate unique IDs such as f001, f002, etc.
-    - Include the source document name.
+    Instructions:
+    1. Generate meaningful and unique questions.
+    2. Write queries in simple, natural, everyday English.
+    3. Questions should sound like real people asking ChatGPT.
+    4. Keep questions short, clear, and conversational.
+    5. Avoid formal, academic, or complicated language.
+    6. Do not directly copy article headings as questions.
+    7. Each question must be answerable from its ideal_context.
+    8. Use only information from the provided chunks.
+    9. Keep ideal_context as exact original document text.
+    10. Do not paraphrase or summarize ideal_context.
+    11. Include relevant passages only.
+    12. Cover different topics and avoid repetitive questions.
+    13. Do not invent or assume information.
+    14. Generate unique sequential IDs: f001 to f015.
+    15. Include the source document name consistently.
+
+    Output rules:
+    - Return valid JSON only.
+    - Follow the provided JSON schema.
+    - Do not include explanations or extra fields.
     """,
 
     input=json.dumps(chunk_data, ensure_ascii=False),
