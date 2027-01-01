@@ -47,7 +47,7 @@ response = client.responses.create(
         "format": {
             "type": "json_schema",
             "name": "retriever_dataset",
-            "strict": True,
+            "strict": True, 
             "schema": retriever_dataset_schema
         }
     }

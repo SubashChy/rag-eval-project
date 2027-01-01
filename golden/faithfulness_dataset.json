@@ -1,0 +1,124 @@
+{
+  "dataset": [
+    {
+      "id": "f001",
+      "query": "What is the status of the Constitution of Nepal as the fundamental law, and what happens to a law that is inconsistent with it?",
+      "ideal_context": [
+        "1. Constitution as Fundamental Law: (1) This Constitution is the fundamental law of Nepal. Any law inconsistent with this Constitution shall, to the extent of such inconsistency, be void. (2) It shall be the duty of every person to uphold this Constitution."
+      ],
+      "source": "The Constitution of Nepal"
+    },
+    {
+      "id": "f002",
+      "query": "Who holds the sovereignty and State power of Nepal, and how must it be exercised?",
+      "ideal_context": [
+        "2. Sovereignty and State Power: The sovereignty and State power of Nepal shall be vested in the Nepali people. It shall be exercised in accordance with the provisions set forth in this Constitution."
+      ],
+      "source": "The Constitution of Nepal"
+    },
+    {
+      "id": "f003",
+      "query": "How does the Constitution of Nepal define the country in terms of its political and state characteristics?",
+      "ideal_context": [
+        "4. State of Nepal: (1) Nepal is an independent, indivisible, sovereign, secular, inclusive, democratic, socialism-oriented, federal democratic republican State. Explanation: For the purposes of this Article, \"secular\" means religious, cultural freedoms, including protection of religion and culture handed down from time immemorial."
+      ],
+      "source": "The Constitution of Nepal"
+    },
+    {
+      "id": "f004",
+      "query": "What are the basic elements of the national interest of Nepal according to the Constitution?",
+      "ideal_context": [
+        "5. National Interest: (1) Safeguarding of the freedom, sovereignty, territorial integrity, nationality, independence and dignity of Nepal, the rights of the Nepali people, border security, economic wellbeing and prosperity shall be the basic elements of the national interest of Nepal. (2) Any conduct and act contrary to the national interest shall be punishable in accordance with the federal law."
+      ],
+      "source": "The Constitution of Nepal"
+    },
+    {
+      "id": "f005",
+      "query": "What rights do consumers have when they receive substandard goods or services?",
+      "ideal_context": [
+        "44. Rights of Consumer: (1) Every consumer shall have the right to obtain quality goods and services. (2) A person who has suffered damage from any substandard goods or services shall have the right to obtain compensation in accordance with law."
+      ],
+      "source": "The Constitution of Nepal"
+    },
+    {
+      "id": "f006",
+      "query": "What does the Constitution provide regarding the right against exile?",
+      "ideal_context": [
+        "45. Right against Exile: No citizen shall be exiled."
+      ],
+      "source": "The Constitution of Nepal"
+    },
+    {
+      "id": "f007",
+      "query": "How can citizens enforce the fundamental rights provided under Part 3 of the Constitution?",
+      "ideal_context": [
+        "46. Right to Constitutional Remedies: There shall be a right to obtain constitutional remedies in the manner set forth in Article 133 or 144 for the enforcement of the rights conferred by this Part."
+      ],
+      "source": "The Constitution of Nepal"
+    },
+    {
+      "id": "f008",
+      "query": "Within what period must the State make legal provisions for implementing the fundamental rights conferred by Part 3?",
+      "ideal_context": [
+        "47. Implementation of Fundamental Rights: The State shall, as required, make legal provisions for the implementation of the rights conferred by this Part, within three years of the commencement of this Constitution."
+      ],
+      "source": "The Constitution of Nepal"
+    },
+    {
+      "id": "f009",
+      "query": "What are the constitutional duties of every citizen of Nepal?",
+      "ideal_context": [
+        "48. Duties of Citizens: Every citizen shall have the following duties:- (a) To safeguard the nationality, sovereignty and integrity of Nepal, while being loyal to the nation; (b) To abide by the Constitution and law; (c) To render compulsory service as and when the State so requires; (d) To protect and preserve public property."
+      ],
+      "source": "The Constitution of Nepal"
+    },
+    {
+      "id": "f010",
+      "query": "What is the role of the directive principles, policies and obligations of the State in governance?",
+      "ideal_context": [
+        "49. To be as Guidelines: (1) The directive principles, policies and obligations set forth in this Part shall be guidelines for governance of the State. (2) The State shall mobilize, or cause to be mobilized, means and resources, as required, to implement the principles, policies and obligations set forth in this Part."
+      ],
+      "source": "The Constitution of Nepal"
+    },
+    {
+      "id": "f011",
+      "query": "What are the political objectives of the State under the directive principles?",
+      "ideal_context": [
+        "50. Directive Principles: (1) The political objective of the State shall be to establish a public welfare system of governance, by establishing a just system in all aspects of national life through the rule of law, values and norms of fundamental rights and human rights, gender equality, proportional inclusion, participation and social justice, while at the same time protecting the life, property, equality and liberties of the people, in keeping with the vitality of freedom, sovereignty, territorial integrity and independence of Nepal; and to consolidate the federal democratic republican system of governance in order to ensure an atmosphere conducive to the enjoyment of fruits of democracy, while at the same time maintaining the relations between the Federal Units on the basis of cooperative federalism and incorporating the principle of proportional participation in the system of governance on the basis of local autonomy and decentralization."
+      ],
+      "source": "The Constitution of Nepal"
+    },
+    {
+      "id": "f012",
+      "query": "What is the constitutional obligation of the State regarding Nepal's development and fundamental rights?",
+      "ideal_context": [
+        "52. Obligations of the State: It shall be the obligation of the State to make Nepal a prosperous and affluent country by protecting and promoting fundamental rights and human rights, pursuing directive principles of the State and gradually implementing policies of the State, while keeping intact the freedom, sovereignty, territorial integrity and independence of Nepal."
+      ],
+      "source": "The Constitution of Nepal"
+    },
+    {
+      "id": "f013",
+      "query": "What are the three levels of the main structure of the Federal Democratic Republic of Nepal?",
+      "ideal_context": [
+        "56. Structure of State: (1) The main structure of the Federal Democratic Republic of Nepal shall be of three levels, namely the Federation, the Province and the Local Level. (2) The Federation, Provinces and Local Levels shall exercise the State power of Nepal in accordance with this Constitution and law."
+      ],
+      "source": "The Constitution of Nepal"
+    },
+    {
+      "id": "f014",
+      "query": "How does the Constitution distribute the powers of the Federation, Provinces and Local Levels?",
+      "ideal_context": [
+        "57. Distribution of State Power: (1) The powers of the Federation shall be vested on the matters enumerated in Schedule-5 and such powers shall be exercised in accordance with this Constitution and the federal law. (2) The powers of a Province shall be vested on the matters enumerated in Schedule-6 and such powers shall be exercised in accordance with this Constitution and the provincial law. (3) The concurrent powers of the Federation and a Province shall be vested on the matters enumerated in Schedule-7 and such powers shall be exercised in accordance with this Constitution, federal law and provincial law. (4) The powers of the Local Level shall be vested on the matters enumerated in Schedule-8 and such powers shall be exercised in accordance with this Constitution and law made by the Rural Municipal Assembly or Municipal Assembly, as the case may be."
+      ],
+      "source": "The Constitution of Nepal"
+    },
+    {
+      "id": "f015",
+      "query": "Which level of government has residuary powers over matters not specified in the constitutional lists or assigned to any level?",
+      "ideal_context": [
+        "58. Residuary Powers: The Federation shall have power on any matter not enumerated in the list of powers of the Federation, Province and Local Level or Concurrent Lists or on any matter which is not so specified in this Constitution as to be exercised by any level."
+      ],
+      "source": "The Constitution of Nepal"
+    }
+  ]
+}

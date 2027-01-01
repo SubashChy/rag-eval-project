@@ -20,7 +20,6 @@ class RerankingRetriever:
         
         pairs = [(query ,doc.page_content ) for doc in candidates]
         scores = self.reranker.perdict(pairs)   
-         # 3. SORT by score, keep the best top_k
         ranked = sorted(zip(candidates, scores), key=lambda x: x[1], reverse=True)
         return [doc for doc, _ in ranked[: self.top_k]]
         
