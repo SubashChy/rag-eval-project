@@ -7,15 +7,14 @@ if str(Path.cwd()) not in sys.path:
 
 from dotenv import load_dotenv
 from config import RETRIEVER_DATASET
-from src.retriever import build_retriever
 from deepeval.test_case import LLMTestCase
 from deepeval.metrics import ContextualPrecisionMetric, ContextualRecallMetric
 from deepeval import evaluate
 from src.reranker import RerankingRetriever
-
+load_dotenv()
 
 with open(RETRIEVER_DATASET , "r" , encoding= "utf-8") as f:
-    goldens = json.load(f)
+    goldens = json.load(f)["dataset"]
 
 retriever = RerankingRetriever()
 
